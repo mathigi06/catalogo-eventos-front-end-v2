@@ -74,3 +74,4 @@ export default defineConfig([
 # catalogo-front-end
 # catalogo-front-end
 # catalogo-eventos-front-end-v2
+# catalogo-eventos-front-end-v2
